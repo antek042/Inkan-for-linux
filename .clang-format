@@ -1,0 +1,61 @@
+# Linux Kernel coding style
+BasedOnStyle: LLVM
+
+# --- WCIĘCIA I TABULATORY ---
+IndentWidth: 8
+TabWidth: 8
+UseTab: Always
+ContinuationIndentWidth: 8
+
+# --- DŁUGOŚĆ LINII ---
+ColumnLimit: 80
+
+# --- KLAMRY ---
+BreakBeforeBraces: Linux
+# Funkcje: klamra w nowej linii
+# if/while/for/switch: klamra w tej samej linii
+
+# --- WSKAŹNIKI I REFERENCJE ---
+PointerAlignment: Right
+# int *ptr, nie int* ptr
+
+# --- SPACJE ---
+SpaceAfterCStyleCast: false
+SpaceBeforeParens: ControlStatementsExceptControlMacros
+SpaceBeforeAssignmentOperators: true
+SpacesInContainerLiterals: false
+
+# --- FUNKCJE ---
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AlwaysBreakAfterReturnType: None
+
+# --- INCLUDES ---
+SortIncludes: CaseInsensitive
+IncludeBlocks: Preserve
+
+# --- MODYFIKATORY DOSTĘPU (dla C++) ---
+AccessModifierOffset: -8
+IndentAccessModifiers: false
+
+# --- INNE ---
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+AlignEscapedNewlines: Left
+AlignOperands: Align
+AlignTrailingComments: true
+
+BreakBeforeBinaryOperators: None
+BreakBeforeTernaryOperators: true
+
+IndentCaseLabels: false
+IndentGotoLabels: false
+IndentPPDirectives: None
+
+KeepEmptyLinesAtTheStartOfBlocks: false
+MaxEmptyLinesToKeep: 1
+
+ReflowComments: false
+FixNamespaceComments: false
