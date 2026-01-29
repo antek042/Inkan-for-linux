@@ -15,7 +15,15 @@
 ## 🚦 Status
 **Alpha** – the project is in a very early stage of development.
 
-## ▶️ Running
+## ▶️ Building and Running
 Requirements:
-- Python 3.10+
-- Installed dependencies from `requirements.txt`
+- C++17 compiler (GCC/Clang)
+- CMake 3.13+
+- Git (for downloading dependencies)
+
+Build steps:
+```bash
+mkdir build
+cd build
+cmake ..
+make
