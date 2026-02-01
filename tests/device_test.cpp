@@ -31,3 +31,24 @@ TEST(DeviceTest, device_get_files_get_files_error)
 	ASSERT_FALSE(files_vec.has_value())
 		<< "Directory should return nullopt";
 }
+
+TEST(DeviceTest, device_copy_files)
+{
+	Device device("device_test_copy_files/source");
+	auto source_files_vec = device.get_files().value();
+
+	std::set<std::string> source_files_set;
+	for (const auto &file : source_files_vec) {
+		source_files_set.insert(file.filename().string());
+	}
+
+	device.copy_files(source_files_vec, "device_test_copy_files/dest");
+	Device dest_device("device_test_copy_files/dest");
+	auto dest_files_vec = dest_device.get_files().value();
+
+	for (const auto &file : dest_files_vec) {
+		EXPECT_TRUE(source_files_set.count(file.filename().string()) >
+			    0)
+			<< "Missing copied file: " << file.filename().string();
+	}
+}

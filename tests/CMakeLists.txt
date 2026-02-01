@@ -16,6 +16,8 @@ add_custom_command(TARGET device_test POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
     ${CMAKE_CURRENT_SOURCE_DIR}/device_test_get_files_files
     ${CMAKE_CURRENT_BINARY_DIR}/device_test_get_files_files
+    ${CMAKE_CURRENT_SOURCE_DIR}/device_test_copy_files
+    ${CMAKE_CURRENT_BINARY_DIR}/device_test_copy_files
     COMMENT "Copying test data files"
 )
 
